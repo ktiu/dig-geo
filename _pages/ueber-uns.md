@@ -39,19 +39,22 @@ Wer bei uns mitmachen möchte, auf die Mailingliste oder Mitgliederliste gesetzt
 
 Eure Ansprechpersonen für den Arbeitkreis sind derzeit (2026-01 bis 2026-12):
 
-- Alina Gombert
+- Charlotte Liebel
 - Johannes Melchert
 - Julia Poerting
 - Linda Ruppert
 - Julia Schinnenburg
-- Till Straube
-- Anna Verwey
- 
+- Sophie Schmidt
+- Niklas Steinke
+
 ## Ehemalige Sprecher\*innen des AK Digitale Geographien
 
 - Hannah Boettcher
 - Leonie Büttner
 - Finn Dammann
 - Yannick Ecker
+- Alina Gombert
 - Malve Jacobsen
 - Astrid Matejcek
+- Till Straube
+- Anna Verwey
